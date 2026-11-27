@@ -1,294 +1,294 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LearnSphere</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interstellar Learning - a student learning resource platform for astronomy and space science.">
+  <title>Interstellar Learning | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>LearnSphere</h1>
-        <p>Free, beginner-friendly learning resources for aspiring developers and computer science students.</p>
 
-        <nav aria-label="navbar">
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#web-development">Web Development</a></li>
-                <li><a href="#python">Python</a></li>
-                <li><a href="#data-structures">Data Structures</a></li>
-                <li><a href="#study-tips">Study Tips</a></li>
-                <li><a href="#resources">Resources</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- ===== HEADER / BRANDING ===== -->
+  <header class="site-header" id="top">
+    <div class="brand">
+      <h1>Interstellar Learning</h1>
+      <p class="tagline">Student Learning Resource Platform &bull; Explore the universe, one lesson at a time</p>
+    </div>
 
-    <main id="home">
-            <section>
-                <h2>Welcome to LearnSphere</h2>
-                <p>
-                    Whether you are writing your first line of code or preparing for advanced
-                    coursework, LearnSphere breaks big topics into small, clear lessons. Pick a
-                    topic below, follow the guided steps, and build something real along the way.
-                </p>
-            </section>
+    <!-- ===== NAVIGATION (Flexbox) ===== -->
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#welcome">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#video-lesson">Video Lesson</a></li>
+        <li><a href="#audio-lesson">Audio</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#study-tips">Study Tips</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-            <hr>
+  <div class="layout">
 
-            <section id="web-development" aria-labelledby="web-heading">
-                <h2 id="web-heading">Web Development Basics</h2>
-                <p>Every website you visit is built from three core technologies working together.</p>
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
 
-            <article>
-                <header>
-                    <h3>Lesson 1: Understanding HTML</h3>
-                    <p><small>Level: Beginner &bull; Reading time: 5 minutes</small></p>
-                </header>
+      <!-- Welcome -->
+      <section id="welcome" class="panel hero" aria-labelledby="welcome-heading">
+        <figure class="hero-figure">
+          <img src="images/hero-ringed-planet.svg" alt="A ringed orange planet and a small grey moon glowing above a dark horizon in a starry sky">
+          <figcaption>Welcome aboard: every journey through the cosmos begins with a single question.</figcaption>
+        </figure>
+        <h2 id="welcome-heading">Welcome, Student Explorer</h2>
+        <p>
+          Interstellar Learning gives students one place to find clear lessons, videos, audio
+          guides, and study resources about astronomy and space exploration. Browse the course
+          modules, watch the featured video, listen to the audio lesson, and use the study
+          resources to check your understanding.
+        </p>
+        <p>
+          New to the topic? Start with <a href="#courses">Module 1: The Solar System</a>, then
+          work through the modules in order.
+        </p>
+      </section>
 
-                <p> HTML (HyperText Markup Language) gives a webpage its structure. It uses
-                <em>elements</em> written with tags to describe headings, paragraphs, links,
-                images, lists, and more. Semantic elements such as
-                <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
-                <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code> tell browsers and
-                screen readers what each part of the page means.
-                </p>
+      <!-- Courses (Grid card section) -->
+      <section id="courses" class="panel" aria-labelledby="courses-heading">
+        <h2 id="courses-heading">Course Modules</h2>
+        <p>Four modules take you from the planets next door to the tools astronomers use today.</p>
 
-                <figure>
-                    <pre>+----------------------------------+
-                        | &lt;header&gt;                         |
-                        +----------------------------------+
-                        | &lt;nav&gt;                            |
-                        +----------------------------------+
-                        | &lt;main&gt;                           |
-                        +----------------------------------+
-                        | &lt;aside&gt;                          |
-                        +----------------------------------+
-                        | &lt;footer&gt;                         |
-                        +----------------------------------+</pre>
-                    <figcaption>
-                        <strong>Figure 1:</strong> A typical semantic page layout, showing where each structural element belongs.
-                    </figcaption>
-                </figure>
-            </article>
+        <div class="card-grid">
 
-            <article>
-                <header>
-                    <h3>Lesson 2: The Three Pillars of the Web</h3>
-                    <p><small>Level: Beginner &bull; Reading time: 4 minutes</small></p>
-                </header>
-                <table>
-                    <caption>How HTML, CSS, and JavaScript differ</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Technology</th>
-                            <th scope="col">Role</th>
-                            <th scope="col">Analogy</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <th scope="row">HTML</th>
-                            <td>Structure and content</td>
-                            <td>The skeleton of a house</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">CSS</th>
-                                <td>Presentation and layout</td>
-                                <td>Paint, furniture, and decoration</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">JavaScript</th>
-                                <td>Behavior and interactivity</td>
-                                <td>Electricity and plumbing</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </article>
-        </section>
+          <article class="card card-featured">
+            <figure>
+              <img src="images/solar-system-orbits.svg" alt="Diagram of eight planets of different sizes orbiting a bright yellow Sun on oval paths">
+              <figcaption>Figure 1: The eight planets and their orbits (not to scale).</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Module 1: The Solar System</h3>
+              <p class="meta">Beginner &bull; 5 lessons &bull; 2 hours</p>
+              <p>
+                Meet the Sun and its eight planets. Learn the difference between rocky planets,
+                gas giants, and ice giants, and see how gravity keeps everything in orbit.
+              </p>
+              <ul>
+                <li>The four rocky inner planets</li>
+                <li>Gas and ice giants</li>
+                <li>Moons, asteroids, and comets</li>
+              </ul>
+            </div>
+          </article>
 
-        <section id="python" aria-labelledby="python-heading">
-            <h2 id="python-heading">Python Programming</h2>
-            <p>Python is a readable, versatile language used in web development, automation, data science, and more.</p>
+          <article class="card">
+            <figure>
+              <img src="images/star-life-cycle.svg" alt="Five glowing circles in a row showing a star as a nebula, protostar, main sequence star, red giant, and white dwarf">
+              <figcaption>Figure 2: The stages in the life of a star.</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Module 2: Stars &amp; Galaxies</h3>
+              <p class="meta">Intermediate &bull; 6 lessons &bull; 3 hours</p>
+              <p>Follow a star from a collapsing gas cloud to its final stage, and learn how astronomers measure huge distances.</p>
+            </div>
+          </article>
 
-            <article>
-                <header>
-                    <h3>Lesson 3: Variables and Control Flow</h3>
-                    <p><small>Level: Beginner &bull; Reading time: 6 minutes</small></p>
-                </header>
-                    <p>A <dfn>variable</dfn> stores a value so you can use it later. Control flow
-                        statements such as <code>if</code>, <code>for</code>, and <code>while</code>
-                        let your program make decisions and repeat actions.
-                    </p>
-                    <figure>
-                        <pre><code>score = 72
+          <article class="card">
+            <figure>
+              <img src="images/rocket-launch.svg" alt="A white and red rocket with a bright flame rising above the ground into a starry night sky">
+              <figcaption>Figure 3: A rocket lifting off.</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Module 3: Space Exploration</h3>
+              <p class="meta">Beginner &bull; 4 lessons &bull; 2 hours</p>
+              <p>Explore the history of spaceflight, how rockets reach orbit, and what missions are studying today.</p>
+            </div>
+          </article>
 
-                        if score &gt;= 50:
-                            print("You passed!")
-                        else:
-                            ("Keep practicing.")
+          <article class="card">
+            <figure>
+              <img src="images/stargazing-telescope.svg" alt="A telescope on a grassy hill pointing up at a night sky with a bright star">
+              <figcaption>Figure 4: Observing the sky with a small telescope.</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Module 4: Stargazing Skills</h3>
+              <p class="meta">Beginner &bull; 3 lessons &bull; 1.5 hours</p>
+              <p>Learn to read a sky map, find constellations, and plan a night of observing with or without a telescope.</p>
+            </div>
+          </article>
 
-                         for number in range(1, 4):
-                            print("Attempt", number)</code></pre>
+        </div>
+      </section>
 
-                        <figcaption><strong>Figure 2:</strong> A short Python example combining a variable, a conditional, and a loop.</figcaption>
-                    </figure>
-                    <p><strong>Try it yourself:</strong></p>
-                    <ol>
-                        <li>Change <code>score</code> to a value below 50 and predict the output.</li>
-                        <li>Change the <code>range</code> so the loop runs five times.</li>
-                        <li>Add an <code>elif</code> branch that prints a message for scores of 90 or higher.</li>
-                    </ol>
-            </article>
+      <!-- Video -->
+      <section id="video-lesson" class="panel" aria-labelledby="video-heading">
+        <h2 id="video-heading">Featured Video Lesson</h2>
+        <article>
+          <h3>A Tour of the Solar System</h3>
+          <p class="meta">Video &bull; 8 seconds &bull; Module 1</p>
+          <figure class="media-figure">
+            <video controls preload="metadata" poster="images/video-poster.png" width="640" height="360">
+              <source src="media/solar-system-tour.mp4" type="video/mp4">
+              <source src="media/solar-system-tour.webm" type="video/webm">
+              Your browser does not support the video element.
+            </video>
+            <figcaption>Planets orbiting the Sun at different speeds. Notice how the inner planets complete their orbits faster than the outer ones.</figcaption>
+          </figure>
+          <p><strong>Watch for:</strong> which planet moves fastest, and which moves slowest.</p>
+        </article>
+      </section>
 
-            <article>
-                <header>
-                    <h3>Lesson 4: Project Idea &mdash; A Number Guessing Game</h3>
-                    <p><small>Level: Beginner &bull; Build time: 45 minutes</small></p>
-                </header>
-                <p>Practice what you have learned by building a small game. Your program should:</p>
-                <ul>
-                    <li>Pick a random number between 1 and 100.</li>
-                    <li>Ask the player for guesses and respond with &ldquo;higher&rdquo; or &ldquo;lower&rdquo;.</li>
-                    <li>Count the number of attempts and display it at the end.</li>
-                    <li>Offer to play again.</li>
-                </ul>
-            </article>
-        </section>
+      <!-- Audio -->
+      <section id="audio-lesson" class="panel" aria-labelledby="audio-heading">
+        <h2 id="audio-heading">Audio Study Companion</h2>
+        <article>
+          <h3>Ambient Space Soundscape</h3>
+          <p class="meta">Audio &bull; 24 seconds</p>
+          <figure class="media-figure">
+            <audio controls preload="none">
+              <source src="media/space-ambience.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+            <figcaption>A calm background track to help you focus while you read or take notes.</figcaption>
+          </figure>
+          <p>Play it quietly while you work through the module notes.</p>
+        </article>
+      </section>
 
-        <hr>
+      <!-- Resources -->
+      <section id="resources" class="panel" aria-labelledby="resources-heading">
+        <h2 id="resources-heading">Study Resources</h2>
+        <p>Trusted places to keep learning outside the course.</p>
 
-        <section id="data-structures" aria-labelledby="ds-heading">
-            <h2 id="ds-heading">Data Structures &amp; Algorithms</h2>
-            <p>Choosing the right way to organize data makes programs faster and easier to reason about.</p>
+        <div class="resource-row">
+          <article class="resource">
+            <h3>NASA Science</h3>
+            <p>Mission news, images, and explainers for every part of the solar system.</p>
+            <a href="https://science.nasa.gov/" target="_blank" rel="noopener">Visit NASA Science</a>
+          </article>
+          <article class="resource">
+            <h3>European Space Agency</h3>
+            <p>Articles and education material about European space missions.</p>
+            <a href="https://www.esa.int/" target="_blank" rel="noopener">Visit ESA</a>
+          </article>
+          <article class="resource">
+            <h3>Stellarium Web</h3>
+            <p>A free online planetarium for practicing the night sky from your browser.</p>
+            <a href="https://stellarium-web.org/" target="_blank" rel="noopener">Open Stellarium</a>
+          </article>
+        </div>
 
-            <article>
-                <header>
-                    <h3>Lesson 5: Common Data Structures at a Glance</h3>
-                    <p><small>Level: Intermediate &bull; Reading time: 8 minutes</small></p>
-                </header>
-                <dl>
-                    <dt>Array / List</dt>
-                        <dd>An ordered collection with fast access by position (index).</dd>
+        <h3>Key Terms to Review</h3>
+        <ol>
+          <li><strong>Orbit:</strong> the path an object takes around another because of gravity.</li>
+          <li><strong>Light-year:</strong> the distance light travels in one year, about 9.46 trillion km.</li>
+          <li><strong>Constellation:</strong> a named pattern of stars.</li>
+          <li><strong>Exoplanet:</strong> a planet that orbits a star other than the Sun.</li>
+        </ol>
+      </section>
 
-                    <dt>Stack</dt>
-                        <dd>Last in, first out (LIFO). Think of a pile of plates; used for undo features and function calls.</dd>
+      <!-- Study tips -->
+      <section id="study-tips" class="panel" aria-labelledby="tips-heading">
+        <h2 id="tips-heading">Study Tips</h2>
+        <article>
+          <h3>Five Habits for Lasting Learning</h3>
+          <ul>
+            <li>Study a little every day instead of cramming.</li>
+            <li>Explain each idea in your own words from memory.</li>
+            <li>Review a topic again after a day, a week, and a month.</li>
+            <li>Sketch diagrams, such as the order of the planets.</li>
+            <li>Test yourself with the key terms before moving on.</li>
+          </ul>
+        </article>
+      </section>
 
-                    <dt>Queue</dt>
-                        <dd>First in, first out (FIFO). Think of a line at a shop; used in task scheduling.</dd>
-
-                    <dt>Hash Table / Dictionary</dt>
-                        <dd>Stores key&ndash;value pairs for very fast lookups.</dd>
-
-                    <dt>Tree</dt>
-                        <dd>A hierarchy of connected nodes, such as a file system or a family tree.</dd>
-                </dl>
-            </article>
-
-            <article>
-                <header>
-                    <h3>Lesson 6: Why Algorithm Speed Matters</h3>
-                    <p><small>Level: Intermediate &bull; Reading time: 5 minutes</small></p>
-                </header>
-
-                <p>Big-O notation describes how an algorithm&rsquo;s running time grows as the input
-                grows. Here is a quick comparison of common growth rates:
-                </p>
-
-                <table>
-                    <caption>Common time complexities</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Notation</th>
-                            <th scope="col">Name</th>
-                            <th scope="col">Example</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>O(1)</td><td>Constant</td><td>Reading an array element by index</td></tr>
-                        <tr><td>O(log n)</td><td>Logarithmic</td><td>Binary search</td></tr>
-                        <tr><td>O(n)</td><td>Linear</td><td>Scanning a list once</td></tr>
-                        <tr><td>O(n log n)</td><td>Linearithmic</td><td>Merge sort</td></tr>
-                        <tr><td>O(n&sup2;)</td><td>Quadratic</td><td>Nested loops over the same list</td></tr>
-                    </tbody>
-                </table>
-            </article>
-        </section>
-
-        <hr>
-
-
+      <!-- Contact -->
+      <section id="contact" class="panel" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Request a Lesson</h2>
+        <p>Is there a space topic you would like us to cover? Tell us.</p>
+        <form action="#" method="post" class="contact-form">
+          <p>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </p>
+          <p class="span-2">
+            <label for="message">Topic idea</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </p>
+          <p class="span-2"><button type="submit">Send request</button></p>
+        </form>
+      </section>
 
     </main>
 
+    <!-- ===== SIDEBAR ===== -->
     <aside aria-label="Secondary information">
-        <section aria-labelledby="progress-heading">
-            <h2 id="progress-heading">Your Learning Progress</h2>
-            <p><label for="p-web">Web Development</label><br><progress id="p-web" value="70" max="100">70%</progress></p>
-            <p><label for="p-py">Python</label><br><progress id="p-py" value="45" max="100">45%</progress></p>
-            <p><label for="p-ds">Data Structures</label><br><progress id="p-ds" value="20" max="100">20%</progress></p>
-        </section>
 
-        <section aria-labelledby="events-heading">
-            <h2 id="events-heading">Upcoming Events</h2>
+      <section class="side-box" aria-labelledby="announce-heading">
+        <h2 id="announce-heading">Announcements</h2>
+        <ul>
+          <li><strong>Module 2 notes</strong> are now available.</li>
+          <li><strong>Study group</strong> for Module 1 meets on Friday afternoon.</li>
+          <li><strong>New video</strong> on how rockets reach orbit is coming soon.</li>
+        </ul>
+      </section>
+
+      <section class="side-box" aria-labelledby="progress-heading">
+        <h2 id="progress-heading">Your Progress</h2>
+        <p><label for="p1">Module 1</label><progress id="p1" value="80" max="100">80%</progress></p>
+        <p><label for="p2">Module 2</label><progress id="p2" value="40" max="100">40%</progress></p>
+        <p><label for="p3">Module 3</label><progress id="p3" value="15" max="100">15%</progress></p>
+      </section>
+
+      <section class="side-box" aria-labelledby="facts-heading">
+        <h2 id="facts-heading">Did You Know?</h2>
+        <ul>
+          <li>A day on Venus is longer than its year.</li>
+          <li>Sunlight takes a little over 8 minutes to reach Earth.</li>
+          <li>Saturn is less dense than water.</li>
+        </ul>
+      </section>
+
+      <section class="side-box" aria-labelledby="quick-heading">
+        <h2 id="quick-heading">Quick Links</h2>
+        <ul>
+          <li><a href="#courses">Course modules</a></li>
+          <li><a href="#video-lesson">Featured video</a></li>
+          <li><a href="#resources">Study resources</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </section>
+
+    </aside>
+  </div>
+
+  <!-- ===== FOOTER (Grid) ===== -->
+  <footer class="site-footer">
+    <section class="footer-about" aria-labelledby="footer-about-heading">
+      <h2 id="footer-about-heading">Interstellar Learning</h2>
+      <p>A student learning resource platform for astronomy and space science.</p>
+    </section>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <h2>Explore</h2>
       <ul>
-        <li><time datetime="2026-11-25">Nov 25</time> &ndash; Live Q&amp;A: Getting started with Python</li>
-        <li><time datetime="2026-11-28">Nov 28</time> &ndash; Workshop: Build your first webpage</li>
-        <li><time datetime="2026-12-05">Dec 5</time> &ndash; Study group: Data structures review</li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#video-lesson">Video</a></li>
+        <li><a href="#audio-lesson">Audio</a></li>
+        <li><a href="#resources">Resources</a></li>
       </ul>
+    </nav>
+    <section class="footer-contact" aria-labelledby="footer-contact-heading">
+      <h2 id="footer-contact-heading">Contact</h2>
+      <address>
+        <a href="mailto:hello@interstellar-learning.example">hello@interstellar-learning.example</a>
+      </address>
     </section>
-
-    <section id="resources" aria-labelledby="resources-heading">
-      <h2 id="resources-heading">Helpful Resources</h2>
-      <ul>
-        <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a></li>
-        <li><a href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener">Official Python Tutorial</a></li>
-        <li><a href="https://git-scm.com/doc" target="_blank" rel="noopener">Git Documentation</a></li>
-        <li><a href="https://visualgo.net/" target="_blank" rel="noopener">VisuAlgo (algorithm visualizations)</a></li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="glossary-heading">
-      <h2 id="glossary-heading">Quick Glossary</h2>
-      <dl>
-        <dt>Syntax</dt>
-        <dd>The rules for writing valid code in a language.</dd>
-        <dt>Debugging</dt>
-        <dd>Finding and fixing errors in a program.</dd>
-        <dt>Repository</dt>
-        <dd>A folder tracked by version control that stores your project history.</dd>
-      </dl>
-    </section>
-
-    <section aria-labelledby="newsletter-heading">
-      <h2 id="newsletter-heading">Weekly Newsletter</h2>
-      <form action="#" method="post">
-        <p>
-          <label for="news-email">Email address:</label><br>
-          <input type="email" id="news-email" name="news-email" required>
-        </p>
-        <p><button type="submit">Subscribe</button></p>
-      </form>
-    </section>
-  </aside>
-
-    <hr>
-
-    <footer>
-        <nav aria-label="Footer navigation">
-            <ul>
-                <li><a href="#home">Back to top</a></li>
-                <li><a href="#web-development">Web Development</a></li>
-                <li><a href="#python">Python</a></li>
-                <li><a href="#data-structures">Data Structures</a></li>
-                <li><a href="#study-tips">Study Tips</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-        <address>
-            Questions? Email <a href="mailto:hello@learnsphere.example">hello@learnsphere.example</a>
-        </address>
-        <p><small>&copy; 2026 LearnSphere. All rights reserved.</small></p>
-    </footer>
+    <p class="copyright"><small>&copy; 2026 Interstellar Learning. All rights reserved.</small></p>
+  </footer>
 
 </body>
 </html>
