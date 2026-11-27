@@ -9,6 +9,52 @@
 </head>
 <body>
 
+  <?php
+
+    $modules = [
+  [
+    "title"       => "The Solar System",
+    "description" => "Meet the Sun and its eight planets. Learn the difference between rocky planets, gas giants, and ice giants, and see how gravity keeps everything in orbit.",
+    "level"       => "Beginner",
+    "lessons"     => 5,
+    "time"        => "2 hours",
+    "image"       => "images/solar-system-orbits.svg",
+    "alt"         => "Diagram of eight planets of different sizes orbiting a bright yellow Sun on oval paths"
+  ],
+  [
+    "title"       => "Stars & Galaxies",
+    "description" => "Follow a star from a collapsing gas cloud to its final stage, and learn how astronomers measure huge distances.",
+    "level"       => "Intermediate",
+    "lessons"     => 6,
+    "time"        => "3 hours",
+    "image"       => "images/star-life-cycle.svg",
+    "alt"         => "Five glowing circles in a row showing a star as a nebula, protostar, main sequence star, red giant, and white dwarf"
+  ],
+  [
+    "title"       => "Space Exploration",
+    "description" => "Explore the history of spaceflight, how rockets reach orbit, and what missions are studying today.",
+    "level"       => "Beginner",
+    "lessons"     => 4,
+    "time"        => "2 hours",
+    "image"       => "images/rocket-launch.svg",
+    "alt"         => "A white and red rocket with a bright flame rising above the ground into a starry night sky"
+  ],
+  [
+    "title"       => "Stargazing Skills",
+    "description" => "Learn to read a sky map, find constellations, and plan a night of observing with or without a telescope.",
+    "level"       => "Beginner",
+    "lessons"     => 3,
+    "time"        => "1.5 hours",
+    "image"       => "images/stargazing-telescope.svg",
+    "alt"         => "A telescope on a grassy hill pointing up at a night sky with a bright star"
+  ]
+];
+
+
+
+
+  ?>
+
   <!-- ===== HEADER / BRANDING ===== -->
   <header class="site-header" id="top">
     <div class="brand">
@@ -60,63 +106,18 @@
         <p>Four modules take you from the planets next door to the tools astronomers use today.</p>
 
         <div class="card-grid">
-
-          <article class="card card-featured">
-            <figure>
-              <img src="images/solar-system-orbits.svg" alt="Diagram of eight planets of different sizes orbiting a bright yellow Sun on oval paths">
-              <figcaption>Figure 1: The eight planets and their orbits (not to scale).</figcaption>
-            </figure>
-            <div class="card-body">
-              <h3>Module 1: The Solar System</h3>
-              <p class="meta">Beginner &bull; 5 lessons &bull; 2 hours</p>
-              <p>
-                Meet the Sun and its eight planets. Learn the difference between rocky planets,
-                gas giants, and ice giants, and see how gravity keeps everything in orbit.
-              </p>
-              <ul>
-                <li>The four rocky inner planets</li>
-                <li>Gas and ice giants</li>
-                <li>Moons, asteroids, and comets</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="card">
-            <figure>
-              <img src="images/star-life-cycle.svg" alt="Five glowing circles in a row showing a star as a nebula, protostar, main sequence star, red giant, and white dwarf">
-              <figcaption>Figure 2: The stages in the life of a star.</figcaption>
-            </figure>
-            <div class="card-body">
-              <h3>Module 2: Stars &amp; Galaxies</h3>
-              <p class="meta">Intermediate &bull; 6 lessons &bull; 3 hours</p>
-              <p>Follow a star from a collapsing gas cloud to its final stage, and learn how astronomers measure huge distances.</p>
-            </div>
-          </article>
-
-          <article class="card">
-            <figure>
-              <img src="images/rocket-launch.svg" alt="A white and red rocket with a bright flame rising above the ground into a starry night sky">
-              <figcaption>Figure 3: A rocket lifting off.</figcaption>
-            </figure>
-            <div class="card-body">
-              <h3>Module 3: Space Exploration</h3>
-              <p class="meta">Beginner &bull; 4 lessons &bull; 2 hours</p>
-              <p>Explore the history of spaceflight, how rockets reach orbit, and what missions are studying today.</p>
-            </div>
-          </article>
-
-          <article class="card">
-            <figure>
-              <img src="images/stargazing-telescope.svg" alt="A telescope on a grassy hill pointing up at a night sky with a bright star">
-              <figcaption>Figure 4: Observing the sky with a small telescope.</figcaption>
-            </figure>
-            <div class="card-body">
-              <h3>Module 4: Stargazing Skills</h3>
-              <p class="meta">Beginner &bull; 3 lessons &bull; 1.5 hours</p>
-              <p>Learn to read a sky map, find constellations, and plan a night of observing with or without a telescope.</p>
-            </div>
-          </article>
-
+          <?php foreach ($modules as $module): ?>
+            <article class="card">
+              <figure>
+                <img src="<?= htmlspecialchars($module["image"]) ?>" alt="<?= htmlspecialchars($module["alt"]) ?>">
+              </figure>
+              <div class="card-body">
+                <h3><?= htmlspecialchars($module["title"]) ?></h3>
+                <p class="meta"><?= htmlspecialchars($module["level"]) ?> &bull; <?= (int) $module["lessons"] ?> lessons &bull; <?= htmlspecialchars($module["time"]) ?></p>
+                <p><?= htmlspecialchars($module["description"]) ?></p>
+              </div>
+            </article>
+          <?php endforeach; ?>
         </div>
       </section>
 
